@@ -1,0 +1,10 @@
+C:\Users\chico\Documents\grafos\apGrafo\bin\Debug\apGrafo.exe.config
+C:\Users\chico\Documents\grafos\apGrafo\bin\Debug\apGrafo.exe
+C:\Users\chico\Documents\grafos\apGrafo\bin\Debug\apGrafo.pdb
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.csproj.AssemblyReference.cache
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.FrmGrafos.resources
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.Properties.Resources.resources
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.csproj.GenerateResource.cache
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.csproj.CoreCompileInputs.cache
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.exe
+C:\Users\chico\Documents\grafos\apGrafo\obj\Debug\apGrafo.pdb
